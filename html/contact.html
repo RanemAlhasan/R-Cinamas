@@ -1,0 +1,179 @@
+<!-- name: Ranem Al Hasan
+  id: 60305805
+  date: 30 - November - 2023  -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/formStyle.css">
+    <link rel="stylesheet" href="../css/formLayout.css">
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="../js/FormValidation.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <a href="../index.html"><img id="logoH" src="../images/logo.png" alt="logo pic"></a>
+        <div id="logging">
+            <a class="link" href="../html/login.html">Log In</a>
+            <a class="link" href="../html/signup.html">Sign Up</a>
+            <a href="#"><img id="profilePic" src="../images/profile.png" alt="profile icon pic"></a>
+        </div>
+    </header>
+
+
+    <section id="mainNavSection">
+        <nav id="mainNav">
+            <a class="link" href="../index.html">HOME</a>
+            <a class="link" href="../html/movies.html">MOVIES</a>
+            <a class="link" href="../html/foods&drinks.html">FOOD & DRINKS</a>
+            <a class="link" href="#">EXPERIENCE</a>
+        </nav>
+    </section>
+
+    <section id="contactFormSection">
+        <form action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="return validateContactForm();">
+            <fieldset id="contactInfo">
+                <legend>How can we help you?</legend>
+
+                <div class="formRow">
+                    <label for="fullName">Full Name*</label>
+                    <input name="fullName" id="fullName" type="text" onblur="validateFullName('fullName');">
+                    <span id="space"></span>
+                    <span id="fullNameError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label for="message">Your Message*</label>
+                    <textarea name="message" id="message"  onblur="validateMessage('message');">
+                    </textarea>
+                    <span id="space"></span>
+                    <span id="messageError" class="error"></span>
+                </div>
+
+                <div class="formRow" id="mailField">
+                    <label for="email">E-mail Address*</label>
+                    <input name="email" id="email" onblur="validateEmail('email');">
+                    <span id="space"></span>
+                    <span id="emailError" class="error"></span>
+                </div>
+
+                <div class="formRow" id="phoneField">
+                    <label for="phoneNum">Phone Number*</label>
+                    <input name="phoneNum" id="phoneNum" type="tel" value="+974" onblur="validatePhoneNumber('phoneNum');">
+                    <span id="space"></span>
+                    <span id="phoneNumError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label>Preferred Contact Method*</label>
+                </div>
+
+                <div class="optGroup">
+
+                    <span id="space"></span>
+                    <span id="methodError" class="error"></span>
+
+                    <div class="contactMethodClass">
+                        <div>
+                            <input name="contactMethod" id="mail" value="mail" type="radio" onclick="changeField();" />
+                        </div>
+
+                        <div class="methods">
+                            <label for="mail">E-mail</label>
+                            <img src="../images/email icon.png" alt="email icon">
+                        </div>
+                    </div>
+                    
+                    <div class="contactMethodClass">
+                        <div>
+                            <input name="contactMethod" id="call" value="call" type="radio" onclick="changeField();" />
+                        </div>
+                        
+                        <div class="methods">
+                            <label for="call">Call</label>
+                            <img src="../images/call icon.png" alt="phone icon">
+                        </div>  
+                    </div>
+                   
+                    <div class="contactMethodClass">
+                        <div>
+                            <input name="contactMethod" id="sms" value="sms" type="radio" />
+                        </div>
+                        
+                        <div class="methods">
+                            <label for="sms">SMS</label>
+                            <img src="../images/sms icon.png" alt="sms icon">
+                        </div>
+                    </div>
+
+                    <div class="contactMethodClass">
+                        <div>
+                            <input name="contactMethod" id="whatsapp" value="whatsapp" type="radio" />
+                        </div>
+
+                        <div class="methods">
+                            <label for="whatsapp">Whatsapp</label>
+                            <img src="../images/whatsapp icon.png" alt="whatsapp icon">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="buttons">
+                    <button class="button" type="submit">Send</button>
+                    <button class="button" type="reset">Cancel</button>
+                </div>
+
+            </fieldset>
+        </form>
+    </section>
+    <footer>
+        <!-- horizontal navigation, in each column an unordered list -->
+        <nav id="footerNav">
+            <div>
+                <ul>
+                    <li class="firstRow">About</li>
+                    <li><a class="link" href="#">About Us</a></li>
+                    <li><a class="link" href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <ul>
+                    <li class="firstRow">Help & Support</li>
+                    <li><a class="link" href="#">FAQs</a></li>
+                    <li><a class="link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <ul id="social">
+                    <li>
+                        <p>Stay In Touch</p>
+                    </li>
+                    <li id="socialPics">
+                        <a href="#"><img src="../images/twitter.png" alt="twitter logo"></a>
+                        <a href="#"><img src="../images/insta.png" alt="instagram logo"></a>
+                        <a href="#"><img src="../images/facebook.png" alt="facebook logo"></a>
+                        <a href="#"><img src="../images/youtube.png" alt="youtube logo"></a>
+                    </li>
+                    <li>
+                        <p>&#169; 2023 R Cinemas. All rights protected.</p>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </footer>
+</body>
+
+</html>

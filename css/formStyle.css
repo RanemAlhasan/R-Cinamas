@@ -1,0 +1,171 @@
+/*  name: Ranem Al Hasan
+    id: 60305805
+    date: 30 - November - 2023 
+*/
+
+form{
+    padding: 3%;
+    position: absolute;
+    left: 25%;
+    width: 50%;
+}
+
+section#loginFormSection form{
+    padding-top: 8%;
+}
+
+section#signupFormSection{
+    position: relative;
+    text-align: left;
+
+    padding-bottom: 48%;
+}
+
+section#loginFormSection{
+    position: relative;
+    text-align: left;
+
+    padding-bottom: 33%;
+}
+
+section#deliveryFormSection{
+    position: relative;
+    text-align: left;
+
+    padding-bottom: 33%;
+}
+
+section#deliveryFormSection form{
+    padding-top: 5%;
+    left: 40%;
+}
+
+img#wallpaper {
+    position: absolute;
+    width: 30%;
+    top: 10%;
+}
+
+img#wallpaper2login{
+    position: absolute;
+    width: 50%;
+    top: 45%;
+    right: -25%;
+}
+
+img#wallpaper2signup{
+    position: absolute;
+    width: 50%;
+    top: 60%;
+    right: -25%;
+}
+
+img#deliveryMan{
+    position: absolute;
+    width: 50%;
+    top: 15%;
+}
+
+fieldset{
+    margin: auto;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid  rgb(131, 128, 132);
+    background-color: rgb(255, 255, 255);
+    padding: 1%;
+}
+
+legend{
+    text-align: left;
+    font-size: 120%;
+    background-color: rgb(210, 188, 214);
+    color: black;
+    width: 40%;
+    padding: 10px;
+    padding-left: 5%;
+    border-radius: 5px;
+}
+
+div.formRow{
+    text-align: left;
+    margin: auto;
+    padding: 10px;
+
+    padding-left: 6%;
+    padding-right: 6%
+}
+
+div.formRow input{
+    font-size: 80%; 
+    color: rgb(70, 68, 68);
+    padding: 5px;
+    background-color: rgb(255, 255, 255);
+    border: 1px gray solid;
+    outline-style: 1px solid;
+    border-radius: 2px;
+}
+
+div#buttons{
+    padding: 2%;
+}
+
+div#buttons button{
+    margin: 20px;
+    background-color: rgb(210, 188, 214);
+    color: black;
+}
+div#buttons button:hover {
+    background-color: #CB6CE6;
+    color: rgb(248, 243, 243);
+}
+
+div.contactMethodClass{
+    align-items: center;
+    justify-items: center;
+    margin: auto;
+
+    padding-top: 20px;
+}
+
+div.contactMethodClass img{
+    width: 25%;
+    justify-self: start;
+}
+
+div.optGroup{
+    align-items: center;
+    justify-items: center;
+    margin: auto;
+}
+
+div.contactMethodClass label{
+    justify-self: start;
+}
+
+div#newsDiv{
+    text-align: left;
+    padding-left: 6%;
+    padding-top: 4%;
+}
+
+div#newsDiv input{
+    margin-left: 50px;
+}
+
+input[type="checkbox"] {
+    align-self: center;
+    width: 20px;
+    height: 20px;
+    
+}
+
+input#showPass {
+    margin-left: 27px;
+}
+
+div#mailField{
+    display: grid;
+}
+div#phoneField{
+    display: none;
+}

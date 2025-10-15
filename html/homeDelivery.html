@@ -1,0 +1,135 @@
+<!-- name: Ranem Al Hasan
+  id: 60305805
+  date: 30 - November - 2023  -->
+  
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Home Delivery</title>
+  
+      <link rel="stylesheet" href="../css/reset.css">
+      <link rel="stylesheet" href="../css/layout.css">
+      <link rel="stylesheet" href="../css/styles.css">
+      <link rel="stylesheet" href="../css/formStyle.css">
+      <link rel="stylesheet" href="../css/formLayout.css">
+      <link rel="stylesheet" href="../css/styles.css">
+      <link rel="stylesheet" href="../css/foods&drinksStyles.css">
+  
+      <script src="../js/FormValidation.js"></script>
+  
+  </head>
+  <body>
+  
+      <header>
+          <a href="../index.html"><img id="logoH" src="../images/logo.png" alt="logo pic"></a>
+          <div id="logging">
+              <a class="link" href="../html/login.html">Log In</a>
+              <a class="link" href="../html/signup.html">Sign Up</a>
+              <a href="#"><img id="profilePic" src="../images/profile.png" alt="profile icon pic"></a>
+          </div>
+      </header>
+  
+      <section id="mainNavSection">
+          <nav id="mainNav">
+              <a class="link" href="../index.html">HOME</a>
+              <a class="link" href="movies.html">MOVIES</a>
+              <a class="link" href="../html/foods&drinks.html">FOOD & DRINKS</a>
+              <a class="link" href="#">EXPERIENCE</a>
+          </nav>
+      </section>
+
+      <section id="deliveryFormSection">
+
+        <img id="deliveryMan" src="../images/delivery.png" alt="delivery man pic">
+
+        <form action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="return validateDeliveryForm();">
+            <fieldset id="shippingInfo">
+                <legend>Shipping Information</legend>
+
+                <div class="formRow">
+                    <label for="building">Building Number*</label>
+                    <input name="building" id="building" type="text" onblur="validateBuilding('building');">
+                    <span id="space"></span>
+                    <span id="buildingError" class="error"></span>
+                </div>
+    
+                <div class="formRow">
+                    <label for="street">Street Name*</label>
+                    <input name="street" id="street" type="text" onblur="validateStreet('street');">
+                    <span id="space"></span>
+                    <span id="streetError" class="error"></span>
+                </div>
+    
+                <div class="formRow">
+                    <label for="cityName">City Name*</label>
+                    <div class="cityName">
+                       <select name="city" id="city">
+                          <option value="doha" selected>Doha</option>
+                          <option value="alrayyan">Al Rayyan</option>
+                          <option value="alwakrah">Al Wakrah</option>
+                          <option value="alkhor">Al Khor</option>
+                          <option value="dukhan">Dukhan</option>
+                          <option value="lusail">Lusail</option>
+                       </select>
+                    </div>
+                </div> 
+
+                <div id="newsDiv">
+                    <label for="newsletter">Whould you like to subscribe to the newsletter? </label>
+                    <input type="checkbox" name="newsletter" id="newsletter">
+                    <span id="space"></span>
+                    <span id="newsError" class="error"></span>
+                </div>
+
+                <div id="buttons">
+                    <button class="button" type="submit">Submit</button>
+                    <button class="button" type="reset">Cancel</button>
+                 </div>
+    
+             </fieldset>
+        </form>
+
+    </section>
+
+      
+      <footer>
+          <!-- horizontal navigation, in each column an unordered list -->
+          <nav id="footerNav">
+              <div>
+                  <ul>
+                      <li class="firstRow">About</li>
+                      <li><a class="link" href="#">About Us</a></li>
+                      <li><a class="link" href="#">Terms & Conditions</a></li>
+                  </ul>
+              </div>
+  
+              <div>
+                  <ul>
+                      <li class="firstRow">Help & Support</li>
+                      <li><a class="link" href="#">FAQs</a></li>
+                      <li><a class="link" href="contact.html">Contact Us</a></li>
+                  </ul>
+              </div>
+  
+              <div>
+                  <ul id="social">
+                      <li>
+                          <p>Stay In Touch</p>
+                      </li>
+                      <li id="socialPics">
+                          <a href="#"><img src="../images/twitter.png" alt="twitter logo"></a>
+                          <a href="#"><img src="../images/insta.png" alt="instagram logo"></a>
+                          <a href="#"><img src="../images/facebook.png" alt="facebook logo"></a>
+                          <a href="#"><img src="../images/youtube.png" alt="youtube logo"></a>
+                      </li>
+                      <li>
+                          <p>&#169; 2023 R Cinemas. All rights protected.</p>
+                      </li>
+                  </ul>
+              </div>
+          </nav>
+      </footer>
+  </body>
+  </html>

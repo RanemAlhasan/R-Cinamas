@@ -1,0 +1,9 @@
+/*  name: Ranem Al Hasan
+    id: 60305805
+    date: 30 - November - 2023 
+*/
+
+main#moviesMain{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}

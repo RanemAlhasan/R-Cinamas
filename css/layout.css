@@ -1,0 +1,31 @@
+/*  name: Ranem Al Hasan
+    id: 60305805
+    date: 30 - November - 2023 
+*/
+
+header{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+    grid-template-areas: "logo space space logging";
+}
+
+header div#logging{
+    grid-area: logging;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+header img#logo{
+    grid-area: logo;
+}
+
+nav#mainNav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+footer nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}

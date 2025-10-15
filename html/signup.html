@@ -1,0 +1,176 @@
+<!-- name: Ranem Al Hasan
+  id: 60305805
+  date: 30 - November - 2023  -->
+  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Sign Up</title>
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/formStyle.css">
+    <link rel="stylesheet" href="../css/formLayout.css">
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <script src="../js/FormValidation.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <a href="../index.html"><img id="logoH" src="../images/logo.png" alt="logo pic"></a>
+        <div id="logging">
+            <a class="link" href="../html/login.html">Log In</a>
+            <a class="link" href="../html/signup.html">Sign Up</a>
+            <a href="#"><img id="profilePic" src="../images/profile.png" alt="profile icon pic"></a>
+        </div>
+    </header>
+
+
+    <section id="mainNavSection">
+        <nav id="mainNav">
+            <a class="link" href="../index.html">HOME</a>
+            <a class="link" href="../html/movies.html">MOVIES</a>
+            <a class="link" href="../html/foods&drinks.html">FOOD & DRINKS</a>
+            <a class="link" href="#">EXPERIENCE</a>
+        </nav>
+    </section>
+
+    <section id="signupFormSection">
+
+        <img id="wallpaper" src="../images/signup.png" alt="wallpaper">
+
+        <form action="https://sit.udst.edu.qa/processform.php" method="post" onsubmit="return validateSignupForm();">
+            <fieldset id="userInfo">
+                <legend>User Information</legend>
+    
+                <div class="formRow">
+                    <label for="fullName">Full Name*</label>
+                    <input name="fullName" id="fullName" type="text" onblur="validateFullName('fullName');">
+                    <span id="space"></span>
+                    <span id="fullNameError" class="error"></span>
+                </div>
+        
+                <div class="formRow">
+                    <label for="username">Username*</label>
+                    <input name="username" id="username" type="text" onblur="validateUserName('username');">
+                    <span id="space"></span>
+                    <span id="usernameError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label for="email">E-mail Address*</label>
+                    <input name="email" id="email" onblur="validateEmail('email');">
+                    <span id="space"></span>
+                    <span id="emailError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label for="confirmEmail">Confirm E-mail Address*</label>
+                    <input name="confirmEmail" id="confirmEmail" onblur="validateConfirmEmail('confirmEmail');">
+                    <span id="space"></span>
+                    <span id="confirmEmailError" class="error"></span>
+                </div>
+
+                <div>
+                    <div class="formRow">
+                        <label for="password">Password*</label>
+                        <div class="showPassword">
+                            <input name="password" id="password" type="password" onblur="validatePassword('password');">
+                            <input name="showPass" id="showPass" type="checkbox" onclick="showPassword();">
+                        </div>
+
+                        <span id="space"></span>
+                        <span id="passwordError" class="error"></span>
+                    </div>
+
+                </div>
+                
+                <div class="formRow">
+                    <label for="confirmPassword">Confirm Password*</label>
+                    <input name="confirmPassword" id="confirmPassword" type="password" onblur="validateConfirmation('password', 'confirmPassword');">
+                    <span id="space"></span>
+                    <span id="confirmPasswordError" class="error"></span>
+                </div>
+    
+                <div class="formRow">
+                    <label for="phoneNum">Phone Number*</label>
+                    <input name="phoneNum" id="phoneNum" type="tel" value="+974" onblur="validatePhoneNumber('phoneNum');">
+                    <span id="space"></span>
+                    <span id="phoneNumError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label for="age">User age*</label>
+                    <input type="number" name="age" id="age" onblur="validateAge('age');">
+                    <span id="space"></span>
+                    <span id="ageError" class="error"></span>
+                </div>
+
+                <div class="formRow">
+                    <label for="birthday">Date Of Birth*</label>
+                    <input type="date" name="birthday" id="birthday" onblur="validateBirthday('birthday');">
+                    <span id="space"></span>
+                    <span id="birthdayError" class="error"></span>
+                </div>
+
+                <div id="newsDiv">
+                    <label for="newsletter">Whould you like to subscribe to the newsletter? </label>
+                    <input type="checkbox" name="newsletter" id="newsletter">
+                    <span id="space"></span>
+                    <span id="newsError" class="error"></span>
+                </div>
+    
+                <div id="buttons">
+                    <button class="button" type="submit">Sign Up</button>
+                    <button class="button" type="reset">Cancel</button>
+                 </div>
+    
+             </fieldset>
+        </form>
+
+        <img id="wallpaper2signup" src="../images/signup2.png" alt="wallpaper">
+    </section>
+    <footer>
+        <!-- horizontal navigation, in each column an unordered list -->
+        <nav id="footerNav">
+            <div>
+                <ul>
+                    <li class="firstRow">About</li>
+                    <li><a class="link" href="#">About Us</a></li>
+                    <li><a class="link" href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <ul>
+                    <li class="firstRow">Help & Support</li>
+                    <li><a class="link" href="#">FAQs</a></li>
+                    <li><a class="link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <ul id="social">
+                    <li>
+                        <p>Stay In Touch</p>
+                    </li>
+                    <li id="socialPics">
+                        <a href="#"><img src="../images/twitter.png" alt="twitter logo"></a>
+                        <a href="#"><img src="../images/insta.png" alt="instagram logo"></a>
+                        <a href="#"><img src="../images/facebook.png" alt="facebook logo"></a>
+                        <a href="#"><img src="../images/youtube.png" alt="youtube logo"></a>
+                    </li>
+                    <li>
+                        <p>&#169; 2023 R Cinemas. All rights protected.</p>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </footer>
+</body>
+</html>
